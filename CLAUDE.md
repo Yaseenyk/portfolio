@@ -69,8 +69,9 @@ JSON-LD, and OG tags only exist post-build.
 - `worker.yml` — deploys `worker/` (Cloudflare: RAG `/api/chat` + MCP `/mcp`
   at yaseen-concierge.yaseenyk.workers.dev) and re-embeds the corpus into
   Vectorize after every Pages deploy. Corpus source: `/llms-full.txt`.
-- Sibling repo `../linkedin-bot` posts to LinkedIn Tue/Wed/Thu at 10:00 UTC
-  on a fixed cycle (post, post, meme, post, poll). Technical posts come from
+- Sibling repo `../linkedin-bot` posts to LinkedIn Mon/Wed/Fri at 10:00 UTC
+  on a fixed cycle (post, meme, post). Since 22 Dec 2026 (the owner got a job):
+  no polls and no job-search posts; `is_job_search` skips any that come back. Technical posts come from
   `topics.txt` first (grounded in a `FACTS` block in its `main.py`, linking to
   the portfolio home), then from `urls.txt` articles. State: `published.json`.
   The link is the last line of the post body (the first-comment approach was
