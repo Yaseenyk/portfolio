@@ -64,10 +64,10 @@ streamerOS is built with Rust and Tauri 2 and a React front end. A Rust evaluato
 
 # Esports Hub: tournament platform for organisers
 
-URL: https://esports.streamerosai.com
+URL: https://esport.streamerosai.com
 Summary: Sign-ups, brackets, points tables, ID cards, live TV screens and gate check-in, with 14 free tools and 100 scheduled how-to guides.
 
-Esports Hub (https://esports.streamerosai.com) is a tournament platform for college and community organisers, built with Next.js 14, React and TypeScript, a Hono API on Cloudflare Workers with D1 (SQL), and tested with Playwright: about 640 browser tests on desktop and phone and about 600 API tests run on every push. It covers registration forms, brackets (single and double elimination, round robin, groups), points tables, schedules, ID cards with in-browser QR reading, certificates, live display screens, and gate check-in. Sign-in uses Google, verified against Google's public keys, with email confirmation before first use, and organisations with roles. The site also carries 100 scheduled how-to guides for organisers, released three a week from 16 November 2026 by a daily build with no API key: each guide is held to written checks (length, sourced facts only, no unsourced statistics, links only to earlier pages).
+Esports Hub (https://esport.streamerosai.com) is a tournament platform for college and community organisers, built with Next.js 14, React and TypeScript, a Hono API on Cloudflare Workers with D1 (SQL), and tested with Playwright: about 640 browser tests on desktop and phone and about 600 API tests run on every push. It covers registration forms, brackets (single and double elimination, round robin, groups), points tables, schedules, ID cards with in-browser QR reading, certificates, live display screens, and gate check-in. Sign-in uses Google, verified against Google's public keys, with email confirmation before first use, and organisations with roles. The site also carries 100 scheduled how-to guides for organisers, released three a week from 16 November 2026 by a daily build with no API key: each guide is held to written checks (length, sourced facts only, no unsourced statistics, links only to earlier pages).
 
 ---
 

@@ -236,7 +236,7 @@
           "@type": "ListItem",
           "position": 4,
           "name": "Esports Hub",
-          "url": "https://esports.streamerosai.com/",
+          "url": "https://esport.streamerosai.com/",
           "description": "Tournament platform: sign-ups, brackets, points tables, ID cards, live screens. About 640 browser tests and 600 API tests."
         },
         {
@@ -250,7 +250,7 @@
           "@type": "ListItem",
           "position": 6,
           "name": "Solar subsidy guide",
-          "url": "https://solar.streamerosai.com/",
+          "url": "https://indiansolar.streamerosai.com/",
           "description": "India rooftop solar subsidy guide and calculator in 13 languages; every figure sourced and dated."
         },
         {

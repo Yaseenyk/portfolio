@@ -82,7 +82,7 @@ const PROJECTS = [
   {
     name: 'Esports Hub', what: 'Tournament platform for organisers', stack: 'Next.js 14, React, TypeScript, Hono on Cloudflare Workers, D1, Playwright',
     text: 'Sign-ups, brackets, points tables, ID cards, live TV screens and gate check-in, with organisations and roles and Google sign-in. About 640 browser tests and 600 API tests run on every push through CI/CD.',
-    links: [a('https://esports.streamerosai.com', 'Live'), a(`${GH}/esports-frontend`, 'Code')],
+    links: [a('https://esport.streamerosai.com', 'Live'), a(`${GH}/esports-frontend`, 'Code')],
   },
   {
     name: 'FitRank', what: 'AI decision support for staffing', stack: 'FastAPI, PostgreSQL and pgvector, PyTorch, React, Docker',

@@ -85,7 +85,7 @@ export const WORK: Work[] = [
     line: "Everything an organiser needs to run a gaming or sports tournament: sign-ups, brackets, points tables, ID cards, live TV screens and gate check-in.",
     result: "About 640 browser tests on desktop and phone and about 600 API tests, on every push.",
     stack: ["Next.js 14", "React", "TypeScript", "Hono", "Cloudflare Workers", "D1 (SQL)", "Playwright"],
-    shot: "esports", live: "https://esports.streamerosai.com/", caseStudy: "/products/esports-hub/",
+    shot: "esports", live: "https://esport.streamerosai.com/", caseStudy: "/products/esports-hub/",
     code: [["Frontend", `${GH}/esports-frontend`], ["API", `${GH}/esports-backend`]],
     study: {
       problem: "A college fest or a local gaming event is run from spreadsheets and WhatsApp groups. Sign-ups are a form, brackets are drawn by hand, and nobody at the gate knows who has paid.",
@@ -159,7 +159,7 @@ export const WORK: Work[] = [
     line: "A guide to India's rooftop solar subsidy with a calculator that checks a vendor's quote, in 13 languages.",
     result: "Every figure carries its source and the date it was checked. The build fails if one does not.",
     stack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Cloudflare D1"],
-    shot: "solar", live: "https://solar.streamerosai.com/", caseStudy: "/products/solar-guide/", code: [["Code", `${GH}/solar-site`]],
+    shot: "solar", live: "https://indiansolar.streamerosai.com/", caseStudy: "/products/solar-guide/", code: [["Code", `${GH}/solar-site`]],
     study: {
       problem: "A household comparing rooftop solar quotes has to work out the central subsidy from government pages, in English, while a vendor quotes a number they cannot check.",
       built: "Thirteen pages in thirteen languages: what the subsidy pays, how to apply, how to check status, and a calculator where you type the system size and the vendor's price and see the subsidy, the cost after it and the payback time. Nothing you type leaves the browser.",

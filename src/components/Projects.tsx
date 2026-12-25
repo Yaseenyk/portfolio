@@ -70,7 +70,7 @@ export const PROJECTS: Project[] = [
   {
     name: "Esports Hub",
     shot: "esports",
-    href: "https://esports.streamerosai.com/",
+    href: "https://esport.streamerosai.com/",
     category: "Full-Stack Product · Live",
     description:
       "A tournament platform for organisers: sign-ups, brackets, points tables, ID cards, live TV screens and gate check-in, with 14 free tools that need no account. Google sign-in is verified against Google's public keys, email is confirmed before first use, and organisations have roles. Built with Claude Code, reviewed and tested by me.",
@@ -78,7 +78,7 @@ export const PROJECTS: Project[] = [
     metrics: ["14 Free Tools", "Google Sign-In", "Orgs and Roles"],
     tech: ["Next.js 14", "React", "TypeScript", "Hono", "Cloudflare Workers", "D1 (SQL)", "Playwright"],
     links: [
-      { href: "https://esports.streamerosai.com/", label: "Live site", icon: "external" },
+      { href: "https://esport.streamerosai.com/", label: "Live site", icon: "external" },
       { href: "https://github.com/Yaseenyk/esports-frontend", label: "Frontend", icon: "github" },
       { href: "https://github.com/Yaseenyk/esports-backend", label: "API", icon: "github" },
     ],

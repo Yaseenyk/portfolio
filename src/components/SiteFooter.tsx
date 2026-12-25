@@ -50,7 +50,7 @@ const COLUMNS: { heading: string; links: { href: string; label: string; external
       { href: "https://spotai.streamerosai.com/", label: "SpotAI", external: true },
       { href: "https://fitrank.streamerosai.com/", label: "FitRank", external: true },
       { href: "https://sable.streamerosai.com/", label: "Sable", external: true },
-      { href: "https://esports.streamerosai.com/", label: "Esports Hub", external: true },
+      { href: "https://esport.streamerosai.com/", label: "Esports Hub", external: true },
       { href: "https://campus.streamerosai.com/", label: "DefendIt", external: true },
       { href: "https://analytics.streamerosai.com/", label: "Analytics dashboard", external: true },
     ],
@@ -58,7 +58,7 @@ const COLUMNS: { heading: string; links: { href: string; label: string; external
   {
     heading: "Free tools and guides",
     links: [
-      { href: "https://solar.streamerosai.com/", label: "Solar subsidy guide", external: true },
+      { href: "https://indiansolar.streamerosai.com/", label: "Solar subsidy guide", external: true },
       { href: "https://exams.streamerosai.com/", label: "Exam dates India", external: true },
       { href: "https://tools.streamerosai.com/", label: "Developer tools", external: true },
       { href: "https://calc.streamerosai.com/", label: "Money calculators", external: true },
